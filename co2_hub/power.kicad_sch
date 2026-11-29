@@ -3202,7 +3202,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C29823"
+		(property "LCSC" "C237304"
 			(at 64.77 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -3571,7 +3571,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C5378"
+		(property "LCSC" "C513710"
 			(at 81.28 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -3995,7 +3995,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C5378"
+		(property "LCSC" "C513710"
 			(at 72.39 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -4871,7 +4871,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C5378"
+		(property "LCSC" "C513710"
 			(at 73.66 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -4964,7 +4964,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C5378"
+		(property "LCSC" "C513710"
 			(at 82.55 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -5594,7 +5594,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C29823"
+		(property "LCSC" "C237304"
 			(at 63.5 124.46 0)
 			(hide yes)
 			(show_name no)

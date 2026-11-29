@@ -62,7 +62,7 @@
           "hatch_thickness": 1.0,
           "min_clearance": 0.5,
           "min_island_area": 10.0,
-          "min_thickness": 0.25,
+          "min_thickness": 0.5,
           "pad_connection": 1,
           "remove_islands": 0,
           "thermal_relief_gap": 0.5,
@@ -252,8 +252,8 @@
           "drill": 0.0
         },
         {
-          "diameter": 0.4,
-          "drill": 0.2
+          "diameter": 0.5,
+          "drill": 0.3
         },
         {
           "diameter": 0.75,
@@ -723,7 +723,7 @@
         "uuid": "58639344-3050-41c9-a876-6afa82650aa6"
       }
     ],
-    "used_designators": "#FLG1-7,C1-32,D1-3,D7-8,H1-4,J1-7,JP1-6,L1-3,Q1-2,R1-27,R36,R38,S1,SW1-2,U1-12,U14",
+    "used_designators": "#FLG1-7,C1-32,D1-3,D7-8,H1-7,J1-7,JP1-6,L1-3,Q1-4,R1-27,R36,R38,S1-2,SW1-2,U1-12,U14",
     "variants": []
   },
   "sheets": [
@@ -746,6 +746,10 @@
     [
       "09182300-fe81-492b-bad5-b0cc5b7b219c",
       "CAN"
+    ],
+    [
+      "44685238-85d1-4291-bd53-7379a226df2d",
+      "Reverse Polarity Protection"
     ]
   ],
   "text_variables": {},
