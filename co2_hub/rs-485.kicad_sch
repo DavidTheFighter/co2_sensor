@@ -302,7 +302,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Interface_UART:THVD1450DR"
+		(symbol "Interface_UART:THVD1450D"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -318,7 +318,7 @@
 					)
 				)
 			)
-			(property "Value" "THVD1450DR"
+			(property "Value" "THVD1450D"
 				(at 1.905 13.97 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -329,7 +329,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "Package_SON:VSON-8-1EP_3x3mm_P0.65mm_EP1.6x2.4mm"
+			(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
 				(at 0 -30.48 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -351,7 +351,7 @@
 					)
 				)
 			)
-			(property "Description" "3.3-V to 5-V RS-485 transceiver with ±18-kV IEC ESD protection, VSON-8"
+			(property "Description" "3.3-V to 5-V RS-485 transceiver with ±18-kV IEC ESD protection, SOIC-8"
 				(at 0 -27.94 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -384,7 +384,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "*VSON*3x3mm*P0.65mm*EP1.6x2.4mm*"
+			(property "ki_fp_filters" "*SOIC*3.9x4.9mm*P1.27mm*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -395,7 +395,7 @@
 					)
 				)
 			)
-			(symbol "THVD1450DR_0_1"
+			(symbol "THVD1450D_0_1"
 				(rectangle
 					(start -7.62 12.7)
 					(end 7.62 -12.7)
@@ -562,7 +562,7 @@
 					)
 				)
 			)
-			(symbol "THVD1450DR_1_1"
+			(symbol "THVD1450D_1_1"
 				(circle
 					(center -0.762 2.54)
 					(radius 0.508)
@@ -1655,117 +1655,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Interface_UART:THVD1450DR")
-		(at 156.21 78.74 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a4f2cb50-3bda-4dfd-bb5c-12cd3e42d61a")
-		(property "Reference" "U4"
-			(at 158.3533 60.96 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "THVD1450DR"
-			(at 158.3533 63.5 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_SON:VSON-8-1EP_3x3mm_P0.65mm_EP1.6x2.4mm"
-			(at 156.21 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/thvd1450.pdf"
-			(at 156.21 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "3.3-V to 5-V RS-485 transceiver with ±18-kV IEC ESD protection, VSON-8"
-			(at 156.21 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Texas Instruments"
-			(at 156.21 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "d96c2238-6659-447f-a3e6-03fe0dfcd44a")
-		)
-		(pin "1"
-			(uuid "f387d956-2bea-400a-b123-8dfcda72564a")
-		)
-		(pin "2"
-			(uuid "a1858648-66ec-492d-ad57-edf837753867")
-		)
-		(pin "4"
-			(uuid "4b1ffeb6-f929-4753-b3f1-b894671b7b03")
-		)
-		(pin "5"
-			(uuid "6141d2ea-4916-4b51-b626-d1b3d2bc9e45")
-		)
-		(pin "6"
-			(uuid "a8ea62fb-9823-4a87-9ad4-4f92fbd44891")
-		)
-		(pin "8"
-			(uuid "c1d6f08a-c81e-4e1f-b1ce-fc374cd27201")
-		)
-		(pin "7"
-			(uuid "364af635-f686-46a6-bdec-a632d673877b")
-		)
-		(instances
-			(project "co2_hub"
-				(path "/032ed60e-c83d-45fe-8a79-75f890542253/7b099b09-a5ef-4a34-8341-b10878f0a5cf"
-					(reference "U4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Transistor_FET:AO3401A")
 		(at 153.67 43.18 0)
 		(mirror x)
@@ -2122,6 +2011,128 @@
 			(project "co2_hub"
 				(path "/032ed60e-c83d-45fe-8a79-75f890542253/7b099b09-a5ef-4a34-8341-b10878f0a5cf"
 					(reference "R5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Interface_UART:THVD1450D")
+		(at 156.21 78.74 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f921d677-3c1d-4717-86a6-cb6a7bf7622e")
+		(property "Reference" "U4"
+			(at 158.3533 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "THVD1450D"
+			(at 158.3533 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+			(at 156.21 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/thvd1450.pdf"
+			(at 156.21 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "3.3-V to 5-V RS-485 transceiver with ±18-kV IEC ESD protection, SOIC-8"
+			(at 156.21 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 156.21 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2671361"
+			(at 156.21 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "7"
+			(uuid "049840f0-c646-4803-a872-98ed8665902f")
+		)
+		(pin "8"
+			(uuid "b0d2956d-18e2-402a-8b74-52dc51fe2244")
+		)
+		(pin "2"
+			(uuid "8e9b0bb8-c9f5-4fd7-b40c-652532faa633")
+		)
+		(pin "3"
+			(uuid "967432e8-6887-403f-aada-9a34a0369369")
+		)
+		(pin "5"
+			(uuid "932761c2-0d46-4873-b0cb-f184d852e9dc")
+		)
+		(pin "4"
+			(uuid "29ed824f-29d4-4008-88c8-0a30eb5bd33c")
+		)
+		(pin "1"
+			(uuid "71adc8ce-9f20-4de7-ab9f-70a54be1b037")
+		)
+		(pin "6"
+			(uuid "487ffec3-90ca-4fb0-a6d1-41213d99f5b5")
+		)
+		(instances
+			(project "co2_hub"
+				(path "/032ed60e-c83d-45fe-8a79-75f890542253/7b099b09-a5ef-4a34-8341-b10878f0a5cf"
+					(reference "U4")
 					(unit 1)
 				)
 			)

@@ -5870,7 +5870,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2867810"
+		(property "LCSC" "C1850340"
 			(at 105.41 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -5881,7 +5881,7 @@
 				)
 			)
 		)
-		(property "Note" "The exact part # is LMR36015FBRNXT, it's the 1MHz version"
+		(property "Note" "The exact part # is LMR36015BRNXR, it's the 1MHz version"
 			(at 105.41 76.2 0)
 			(hide yes)
 			(show_name no)
