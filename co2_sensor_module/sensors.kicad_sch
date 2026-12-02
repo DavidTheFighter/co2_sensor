@@ -4027,7 +4027,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "eedefc9a-dad9-48cb-817f-1b6d311eea4b")
 		(property "Reference" "U1"

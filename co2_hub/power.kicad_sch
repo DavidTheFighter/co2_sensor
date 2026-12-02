@@ -12,7 +12,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "U"
-				(at -5.08 5.08 0)
+				(at -5.08 7.366 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -23,7 +23,7 @@
 				)
 			)
 			(property "Value" "LMR36006xxxxx"
-				(at 0 5.08 0)
+				(at 0 8.89 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -91,7 +91,7 @@
 			)
 			(symbol "LMR36006xxxxx_0_1"
 				(rectangle
-					(start -7.62 3.81)
+					(start -7.62 6.35)
 					(end 7.62 -8.89)
 					(stroke
 						(width 0.254)
@@ -103,10 +103,9 @@
 				)
 			)
 			(symbol "LMR36006xxxxx_1_1"
-				(pin no_connect line
-					(at 21.59 -13.97 0)
+				(pin passive line
+					(at 10.16 3.81 180)
 					(length 2.54)
-					(hide yes)
 					(name "NC"
 						(effects
 							(font
@@ -294,7 +293,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "U"
-				(at -5.08 5.08 0)
+				(at -5.08 7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -305,7 +304,7 @@
 				)
 			)
 			(property "Value" "LMR36015"
-				(at 0 5.08 0)
+				(at 0 7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -373,7 +372,7 @@
 			)
 			(symbol "LMR36015_0_1"
 				(rectangle
-					(start -7.62 3.81)
+					(start -7.62 6.35)
 					(end 7.62 -8.89)
 					(stroke
 						(width 0.254)
@@ -385,10 +384,9 @@
 				)
 			)
 			(symbol "LMR36015_1_1"
-				(pin no_connect line
-					(at 21.59 -13.97 0)
+				(pin passive line
+					(at 10.16 3.81 180)
 					(length 2.54)
-					(hide yes)
 					(name "NC"
 						(effects
 							(font
@@ -1629,6 +1627,12 @@
 		(uuid "cf94941c-a31a-46e6-8d8c-67e6dc5ea20a")
 	)
 	(junction
+		(at 116.84 118.11)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "df9db2b2-01d7-452f-be51-6ef7f73db311")
+	)
+	(junction
 		(at 137.16 135.89)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1646,6 +1650,12 @@
 		(color 0 0 0 0)
 		(uuid "fae1eeed-1f68-46f6-b4ea-1a0c90c8ac13")
 	)
+	(junction
+		(at 118.11 74.93)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fb62a48c-449b-4fac-90a7-06d581703792")
+	)
 	(wire
 		(pts
 			(xy 144.78 118.11) (xy 153.67 118.11)
@@ -1655,6 +1665,16 @@
 			(type default)
 		)
 		(uuid "01120e8c-8935-4917-b1a7-e0b14cac0e96")
+	)
+	(wire
+		(pts
+			(xy 115.57 72.39) (xy 118.11 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02b68587-2bd3-482a-9637-9aaa1d754047")
 	)
 	(wire
 		(pts
@@ -1695,6 +1715,16 @@
 			(type default)
 		)
 		(uuid "0725ae1d-eeaf-4321-b5b2-63f96462dd39")
+	)
+	(wire
+		(pts
+			(xy 118.11 72.39) (xy 118.11 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "07dd1227-7c78-422c-ba77-cfc098ef154d")
 	)
 	(wire
 		(pts
@@ -1745,6 +1775,16 @@
 			(type default)
 		)
 		(uuid "102d6d75-808d-4529-931e-872bd1786023")
+	)
+	(wire
+		(pts
+			(xy 118.11 74.93) (xy 128.27 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "115fb278-1ab4-42eb-afd8-7ef7f69d5be6")
 	)
 	(wire
 		(pts
@@ -1805,6 +1845,16 @@
 			(type default)
 		)
 		(uuid "1c0ff136-093d-47d7-9206-94f3c87c543f")
+	)
+	(wire
+		(pts
+			(xy 116.84 118.11) (xy 127 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1df5dd98-046a-48cc-8054-3eb1e47bd0f6")
 	)
 	(wire
 		(pts
@@ -1988,7 +2038,7 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 74.93) (xy 128.27 74.93)
+			(xy 115.57 74.93) (xy 118.11 74.93)
 		)
 		(stroke
 			(width 0)
@@ -2088,6 +2138,16 @@
 	)
 	(wire
 		(pts
+			(xy 116.84 115.57) (xy 116.84 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "65d2499a-8e61-47f8-a25c-30a9ca0ae8fe")
+	)
+	(wire
+		(pts
 			(xy 82.55 92.71) (xy 88.9 92.71)
 		)
 		(stroke
@@ -2145,6 +2205,16 @@
 			(type default)
 		)
 		(uuid "71b01d03-b79e-456e-8d9d-568d157dc5b3")
+	)
+	(wire
+		(pts
+			(xy 114.3 115.57) (xy 116.84 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "724b7e35-5b94-4f7c-bf03-3f0d2ac550af")
 	)
 	(wire
 		(pts
@@ -2708,7 +2778,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 118.11) (xy 127 118.11)
+			(xy 114.3 118.11) (xy 116.84 118.11)
 		)
 		(stroke
 			(width 0)
@@ -4308,10 +4378,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "72cc8e19-5d93-48d9-9f2b-8b91d7d57ec9")
 		(property "Reference" "U15"
-			(at 104.14 110.49 0)
+			(at 104.14 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4321,7 +4390,7 @@
 			)
 		)
 		(property "Value" "LMR36006xxxxx"
-			(at 104.14 113.03 0)
+			(at 104.14 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5814,10 +5883,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "ed7635a8-09e9-4c22-9e0d-90ebc16bf41c")
 		(property "Reference" "U7"
-			(at 105.41 67.31 0)
+			(at 105.41 65.786 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5827,7 +5895,7 @@
 			)
 		)
 		(property "Value" "LMR36015"
-			(at 105.41 69.85 0)
+			(at 105.41 68.326 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

@@ -12,7 +12,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "U"
-				(at -5.08 5.08 0)
+				(at -5.08 7.366 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -23,7 +23,7 @@
 				)
 			)
 			(property "Value" "LMR36006xxxxx"
-				(at 0 5.08 0)
+				(at 0 8.89 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -91,7 +91,7 @@
 			)
 			(symbol "LMR36006xxxxx_0_1"
 				(rectangle
-					(start -7.62 3.81)
+					(start -7.62 6.35)
 					(end 7.62 -8.89)
 					(stroke
 						(width 0.254)
@@ -103,10 +103,9 @@
 				)
 			)
 			(symbol "LMR36006xxxxx_1_1"
-				(pin no_connect line
-					(at 21.59 -13.97 0)
+				(pin passive line
+					(at 10.16 3.81 180)
 					(length 2.54)
-					(hide yes)
 					(name "NC"
 						(effects
 							(font
@@ -1507,6 +1506,12 @@
 		(uuid "c901cff4-71ba-4810-b7fb-06737e65f7e8")
 	)
 	(junction
+		(at 86.36 52.07)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d24603ca-762a-40d0-a2ab-f6229ab6dc91")
+	)
+	(junction
 		(at 165.1 52.07)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1630,6 +1635,16 @@
 	)
 	(wire
 		(pts
+			(xy 86.36 49.53) (xy 86.36 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "133ccc62-78b0-4f5e-be2a-dd4542901550")
+	)
+	(wire
+		(pts
 			(xy 198.12 76.2) (xy 198.12 69.85)
 		)
 		(stroke
@@ -1687,6 +1702,16 @@
 			(type default)
 		)
 		(uuid "2924636c-85fe-49eb-8b56-3d3c205ad3e3")
+	)
+	(wire
+		(pts
+			(xy 83.82 49.53) (xy 86.36 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29b84c26-9aa6-4c80-9508-260fdd68099e")
 	)
 	(wire
 		(pts
@@ -2230,6 +2255,16 @@
 	)
 	(wire
 		(pts
+			(xy 86.36 52.07) (xy 96.52 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab0aacf4-257d-4494-a22c-13c0c3280c03")
+	)
+	(wire
+		(pts
 			(xy 246.38 81.28) (xy 248.92 81.28)
 		)
 		(stroke
@@ -2540,7 +2575,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 52.07) (xy 96.52 52.07)
+			(xy 83.82 52.07) (xy 86.36 52.07)
 		)
 		(stroke
 			(width 0)
@@ -3316,10 +3351,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "5d948573-3a8b-4701-8b35-ec5ac47aa5bf")
 		(property "Reference" "U12"
-			(at 73.66 44.45 0)
+			(at 73.66 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3329,7 +3363,7 @@
 			)
 		)
 		(property "Value" "LMR36006xxxxx"
-			(at 73.66 46.99 0)
+			(at 73.66 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
